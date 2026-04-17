@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi there 👋 I'm Nutthanicha
 
-<!--
-**minuse16/minuse16** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Engineering Graduate  
+💻 Front-End Developer | UI/UX Designer  
+🚀 Passionate about Web Development and Technology
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Skills
+
+### Front-End
+React • Tailwind CSS • HTML • CSS • JavaScript
+
+### Programming
+Python • Java • C • C++ • PHP • Dart
+
+### Database
+MySQL • Oracle
+
+### Tools
+Figma • GitHub • Google Colab
+
+---
+
+## 📌 Featured Projects
+
+🔹 AI Model Training Web  
+🔹 Drone Tracking System  
+🔹 Coursework Assignments
+
+---
+
+## 📫 Contact Me
+
+📧 nutthanicha.slk@gmail.com  
+🔗 github.com/minuse16
