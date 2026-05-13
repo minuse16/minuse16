@@ -20,8 +20,8 @@
 ### 🎨 Front-End Development
 - React
 - Tailwind CSS
-- HTML5
-- CSS3
+- HTML
+- CSS
 
 ### 📱 Mobile Development
 - Flutter
